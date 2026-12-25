@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Two passes the divisor test and is admitted, while one is excluded by the lower bound even though it has no other positive divisors.",
+      "clause": "prime",
+      "conclusion": "Every number certified as a prime by this predicate is a prime in the source sense, and each ordinary prime satisfies the predicate.",
+      "definitions": "A natural number is prime precisely when it is at least two and each natural divisor is either one or that number. This is the elementary divisor definition of a prime.",
+      "dependencies": "Only divisibility of natural numbers and the standard elementary characterization of primes enter the predicate. No external decision oracle occurs in the Lean definition.",
+      "hypotheses": "The explicit lower bound excludes both zero and one. The divisor condition applies only to genuine divisors and does not permit improper divisors other than the number itself.",
+      "nonvacuity": "The first two prime numbers, two and three, satisfy the predicate by direct checking of their positive divisor sets.",
+      "quantifiers": "Each number tested for primality and every divisor in the defining condition are natural numbers. The universal divisor test covers all natural divisors of the number being tested.",
+      "scope_and_credit": "The word prime in the native definition and the examples carries its ordinary arithmetic meaning. The audit preserves that meaning without adding a primality convention foreign to the entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At input three the sole smaller prime is two. An equal candidate would have difference zero, which is not the positive smooth number allowed by the rule.",
+      "clause": "smaller",
+      "conclusion": "Each accepted candidate is a strictly smaller prime, exactly as the positive smooth difference in the native maximum rule requires.",
+      "definitions": "The candidate condition demands primality and a strict inequality placing the candidate below the input prime. The difference is taken in the natural numbers.",
+      "dependencies": "The strict inequality makes natural subtraction coincide with the positive difference intended by the source and avoids any issue from truncated subtraction.",
+      "hypotheses": "The strict inequality excludes an equal or larger candidate before natural subtraction is used. The prime predicate excludes zero and one as candidates.",
+      "nonvacuity": "Input three and candidate two satisfy the strict bound and their positive difference is one, so the smaller-prime premise is genuinely realizable.",
+      "quantifiers": "For each input prime the admissibility predicate tests a natural candidate. In the existential conclusions the candidate follows the fixed input number or index.",
+      "scope_and_credit": "The native name field uses a positive smooth difference, and its first example uses a strictly smaller prime. The strict order in Lean makes that implicit restriction explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Gap one is included by choosing both exponents zero. Gap fourteen is rejected because seven divides it, while gap eighteen is admitted as two times the square of three.",
+      "clause": "smooth",
+      "conclusion": "The Lean condition recognizes exactly the positive gaps allowed by the entry. It admits every product of powers of two and three and rejects gaps with other prime divisors.",
+      "definitions": "A positive integer is smooth for the prime bound three precisely when all of its prime divisors are two or three. Its unique prime factorization then gives the product of the respective powers.",
+      "dependencies": "The equivalence uses unique factorization of positive integers and the referenced smooth-number convention, which includes one.",
+      "hypotheses": "The candidate is strictly below the input prime, so the tested difference is positive. The bases two and three are the only permitted primes and no restriction is placed on the size of either exponent.",
+      "nonvacuity": "The examples with gaps one, four and eighteen give three concrete witnesses, including two different choices of zero and nonzero exponents.",
+      "quantifiers": "Two natural exponents are existentially quantified for each proposed gap. Each exponent is independent and may be zero, and either prime base may consequently be absent.",
+      "scope_and_credit": "The name field and the three frozen examples specify the meaning and boundary case of the smoothness requirement. The cited independent statement adopts the same convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index two the eligible list consists precisely of two and three. It has length two regardless of which order is chosen for the auxiliary witness.",
+      "clause": "rank",
+      "conclusion": "The number of distinct primes at most the endpoint equals the requested index, so the endpoint is exactly the prime of that rank.",
+      "definitions": "The length counts distinct primes through the proposed endpoint, because the neighboring membership clause exhausts the primes at most that endpoint and the endpoint itself is prime.",
+      "dependencies": "Ranking uses the elementary fact that a finite set of mutually distinct primes has cardinality equal to the length of any duplicate-free list enumerating it.",
+      "hypotheses": "Both duplicate freedom and the exact length are required. Neither an ordering hypothesis nor a list of numbers chosen with multiplicity is needed.",
+      "nonvacuity": "For input three the list containing two and three is a concrete admissible witness with the asserted length and no repeated element.",
+      "quantifiers": "At each natural index the formal predicate asks for a finite list of natural numbers without repetitions and with length equal to the index.",
+      "scope_and_credit": "The frozen definition identifies the input with the prime of the stated rank. Its offset field starts with the second prime, and the display acknowledges the historical change.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At endpoint three the membership condition includes two and three and excludes four and five. If two candidate endpoints were distinct, the larger prime would give a strictly larger prime count.",
+      "clause": "initial",
+      "conclusion": "The list describes the exact initial segment of the primes, rather than an arbitrary equally long collection. Its cardinality determines a unique prime endpoint.",
+      "definitions": "A number belongs to the witness list precisely when it is prime and no greater than the proposed endpoint. Requiring the endpoint prime ensures the initial segment includes that endpoint.",
+      "dependencies": "The exhaustive membership condition is used with duplicate freedom and exact length. These requirements jointly encode the conventional ordinal position in the prime sequence.",
+      "hypotheses": "The prime test excludes composite integers from the list, while the endpoint inequality excludes later primes. Conversely every smaller or equal prime must occur.",
+      "nonvacuity": "A finite enumeration of the primes through any fixed prime supplies the required list. The two-element initial segment is a direct boundary witness.",
+      "quantifiers": "The membership biconditional quantifies over all natural numbers. It characterizes the list separately at each input prime and intended index.",
+      "scope_and_credit": "The native name field specifies the prime at the input index, and the revision history explains the offset. No ordering of the auxiliary Lean list is attributed to the source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The starting index gives prime three and the final index gives the ten-millionth prime. Both were included in the independent check, and the first prime was excluded.",
+      "clause": "range",
+      "conclusion": "The target requests an eligible prime at every reported index in that entire finite prefix, rather than only within a range of prime values.",
+      "definitions": "The upper bound measures ordinal prime index, not the numerical magnitude of the prime itself. The input number is recovered by the separate prime-rank predicate.",
+      "dependencies": "Revision twenty-four raised the reported limit after revision twenty-two had already changed the offset. The independent bounded sieve enumerated enough primes to cover the endpoint.",
+      "hypotheses": "The lower bound follows the offset. The upper bound is exactly ten to the seventh power, and the quantified type rules out nonintegral indices.",
+      "nonvacuity": "There are nine million nine hundred ninety-nine thousand nine hundred ninety-nine tested indices. The independently generated prime list reached the last index and exhibited a successful predecessor there.",
+      "quantifiers": "The universal quantifier ranges over the natural prime indices from two through ten million, with both endpoints included.",
+      "scope_and_credit": "The original author reported an earlier computation and Sean A. Irvine raised the stated endpoint in the source history. The stronger index limit is a recorded finite result, distinct from the unrestricted conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first included prime, two is the only smaller prime and the gap is one. This gives the correct positive sequence value without any special exclusion.",
+      "clause": "exists",
+      "conclusion": "A nonempty finite candidate set has a prime maximum and hence the sequence value is positive. An empty candidate set instead gives precisely the stipulated zero value.",
+      "definitions": "An accepted witness is a smaller prime with the required positive smooth difference. Such witnesses form a finite subset below the input prime.",
+      "dependencies": "Only the finite maximum principle is needed to pass between the existential predecessor formulation and the nonzero sequence value. The program and the frozen comments supply bounded checks.",
+      "hypotheses": "The candidate must meet all three primitive conditions. For the indexed version the input prime must also have exactly the allotted rank.",
+      "nonvacuity": "The first included prime admits a direct witness, and the independent finite search found witnesses all the way to the reported endpoint. The general conjecture extends beyond that finite evidence.",
+      "quantifiers": "For every index in the reported positive finite range, the existential witness is chosen after the input is fixed. It may depend on that input, and no single predecessor is required to work universally.",
+      "scope_and_credit": "The source reports a bounded computation, which was independently reproduced. The finite assertion is kept separate from the unrestricted conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9896d7e28c28974f28fa6fd924fb6e0b63f5e8f0c67dd495a49ad9e4cbf02945",
+  "repository": "lean4human/L4H-20261225-085605-0ED8-ZhouSmoothGapFiniteRange",
+  "reviewer_operation": "site-review-X1f1Y8kO8DPrIyfmzGbvHQ-rZOJNaQ-pB7u0PNGBdTE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The clauses cover the exact primality and smooth-predecessor definitions, the complete list and length conditions that determine rank, both inclusive index endpoints and the existential witness at each index. This is the reported finite verification scope, and an independent exhaustive calculation checks that scope.",
+  "source_digest": "fdecf44b6cca1386d297839a3ba88800d3b064735b152db3fa3f9a3ca18d48c0",
+  "target_id": "proposition"
+}
