@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-085605-0ED8-ZhouSmoothGapFiniteRange",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "69aa11b77ccccc66538d873b6dc60d92eeea503721b5be8019c63abb821ee71d",
+      "source": {
+        "revision": "dca6ea5367400cd1614db5ee05f9ff549c62b24c",
+        "path": "README.md",
+        "sha256": "fdecf44b6cca1386d297839a3ba88800d3b064735b152db3fa3f9a3ca18d48c0",
+        "authors": [
+          "Sean A. Irvine"
+        ],
+        "locator": "OEIS A394660, revision thirty, lines five and six, the parenthetical report of verification through the ten millionth index. The offset is on line twenty-nine.",
+        "prior_credit": "Lei Zhou reported the initial check. Sean A. Irvine raised the reported bound to ten million in revision twenty-four. Chai Wah Wu later supplied a heap search. Credit for the index change belongs to Irvine."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $p_n$ be the $n$th prime with $p_1=2$. For $n\\ge2$, let $a(n)$ be the largest prime $q<p_n$ such that $p_n-q=2^i3^j$ for integers $i,j\\ge0$. If there is no such prime, put $a(n)=0$.\n\nFor every integer $2\\le n\\le10^7$ we have $a(n)>0$. The bound is on the prime index.",
+          "title": "Prime predecessors through the ten millionth prime",
+          "value": "The reported computation has a definite endpoint. Certifying the full interval would extend the available checks of initial prime values."
+        },
+        "zh": {
+          "statement": "按从小到大的顺序记第 $n$ 个素数为 $p_n$，其中 $p_1=2$。对 $n\\ge2$，令 $a(n)$ 为满足 $q<p_n$ 且 $p_n-q=2^i3^j$ 的最大素数 $q$，其中 $i,j$ 为非负整数。若不存在这样的素数，令 $a(n)=0$。\n\n对每个整数 $2\\le n\\le10^7$，均有 $a(n)>0$。这里的上界约束素数的下标。",
+          "title": "前一千万个素数中奇素数的光滑差检验",
+          "value": "原文报告的计算有明确终点。完整核验这一段可以把现有有限范围的结果向前推进。"
+        }
+      }
+    }
+  }
 }
