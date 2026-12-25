@@ -1,0 +1,34 @@
+import Section0
+import Section1
+import Section2
+import Section3
+import Section4
+import Section5
+import Section6
+import Section7
+import Section8
+import Section9
+import Section10
+import Section11
+import Section12
+import Section13
+import Section14
+import Section15
+import Section16
+import Section17
+import Section18
+import Section19
+import Section20
+import Section21
+import Section22
+import Section23
+import Section24
+import Section25
+import Section26
+import Section27
+import Section28
+import Section29
+namespace Smooth
+theorem allGaps : Interval 3 180355074 :=
+  (glue (glue (glue (glue (glue (glue (glue span0 span1) (glue span2 (glue span3 span4))) (glue (glue span5 (glue span6 span7)) (glue span8 (glue span9 span10)))) (glue (glue (glue span11 span12) (glue span13 (glue span14 span15))) (glue (glue span16 (glue span17 span18)) (glue span19 (glue span20 span21))))) (glue (glue (glue (glue span22 span23) (glue span24 (glue span25 span26))) (glue (glue span27 (glue span28 span29)) (glue span30 (glue span31 span32)))) (glue (glue (glue span33 (glue span34 span35)) (glue span36 (glue span37 span38))) (glue (glue span39 (glue span40 span41)) (glue span42 (glue span43 span44)))))) (glue (glue (glue (glue (glue span45 span46) (glue span47 (glue span48 span49))) (glue (glue span50 (glue span51 span52)) (glue span53 (glue span54 span55)))) (glue (glue (glue span56 span57) (glue span58 (glue span59 span60))) (glue (glue span61 (glue span62 span63)) (glue span64 (glue span65 span66))))) (glue (glue (glue (glue span67 span68) (glue span69 (glue span70 span71))) (glue (glue span72 (glue span73 span74)) (glue span75 (glue span76 span77)))) (glue (glue (glue span78 (glue span79 span80)) (glue span81 (glue span82 span83))) (glue (glue span84 (glue span85 span86)) (glue span87 (glue span88 span89))))))) (glue (glue (glue (glue (glue (glue span90 span91) (glue span92 (glue span93 span94))) (glue (glue span95 (glue span96 span97)) (glue span98 (glue span99 span100)))) (glue (glue (glue span101 span102) (glue span103 (glue span104 span105))) (glue (glue span106 (glue span107 span108)) (glue span109 (glue span110 span111))))) (glue (glue (glue (glue span112 span113) (glue span114 (glue span115 span116))) (glue (glue span117 (glue span118 span119)) (glue span120 (glue span121 span122)))) (glue (glue (glue span123 (glue span124 span125)) (glue span126 (glue span127 span128))) (glue (glue span129 (glue span130 span131)) (glue span132 (glue span133 span134)))))) (glue (glue (glue (glue (glue span135 span136) (glue span137 (glue span138 span139))) (glue (glue span140 (glue span141 span142)) (glue span143 (glue span144 span145)))) (glue (glue (glue span146 span147) (glue span148 (glue span149 span150))) (glue (glue span151 (glue span152 span153)) (glue span154 (glue span155 span156))))) (glue (glue (glue (glue span157 span158) (glue span159 (glue span160 span161))) (glue (glue span162 (glue span163 span164)) (glue span165 (glue span166 span167)))) (glue (glue (glue span168 (glue span169 span170)) (glue span171 (glue span172 span173))) (glue (glue span174 (glue span175 span176)) (glue span177 (glue span178 span179))))))))
+end Smooth
