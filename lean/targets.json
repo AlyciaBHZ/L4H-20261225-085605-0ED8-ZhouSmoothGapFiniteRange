@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "69aa11b77ccccc66538d873b6dc60d92eeea503721b5be8019c63abb821ee71d",
-      "source": {
-        "revision": "dca6ea5367400cd1614db5ee05f9ff549c62b24c",
-        "path": "README.md",
-        "sha256": "fdecf44b6cca1386d297839a3ba88800d3b064735b152db3fa3f9a3ca18d48c0",
-        "authors": [
-          "Sean A. Irvine"
-        ],
-        "locator": "OEIS A394660, revision thirty, lines five and six, the parenthetical report of verification through the ten millionth index. The offset is on line twenty-nine.",
-        "prior_credit": "Lei Zhou reported the initial check. Sean A. Irvine raised the reported bound to ten million in revision twenty-four. Chai Wah Wu later supplied a heap search. Credit for the index change belongs to Irvine."
-      },
       "reading": {
         "en": {
           "statement": "Let $p_n$ be the $n$th prime with $p_1=2$. For $n\\ge2$, let $a(n)$ be the largest prime $q<p_n$ such that $p_n-q=2^i3^j$ for integers $i,j\\ge0$. If there is no such prime, put $a(n)=0$.\n\nFor every integer $2\\le n\\le10^7$ we have $a(n)>0$. The bound is on the prime index.",
@@ -35,7 +23,43 @@
           "title": "前一千万个素数中奇素数的光滑差检验",
           "value": "原文报告的计算有明确终点。完整核验这一段可以把现有有限范围的结果向前推进。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The upper limit is a rank. The prime two is excluded and the endpoint is included.",
+        "correspondence": {
+          "conclusion": "There is a qualifying smaller prime for the prime at that index.",
+          "correspondence": "Restrict the candidate prime to be strictly smaller before subtracting, so natural subtraction gives the ordinary positive difference. The two natural exponents can both be zero. A duplicate-free list contains exactly the primes through the specified prime, so its length determines the rank. A nonempty subset of smaller primes has a maximum. Requiring a witness is therefore equivalent to ruling out the zero term on the stated interval.",
+          "definitions": "A prime is a natural number at least two with no positive divisors except one and itself. A permitted difference is a product of nonnegative powers of two and three.",
+          "hypotheses": "Every index from two through ten million inclusive.",
+          "reviewer": "site-review-X1f1Y8kO8DPrIyfmzGbvHQ-rZOJNaQ-pB7u0PNGBdTE",
+          "scope": "The upper limit is a rank. The prime two is excluded and the endpoint is included.",
+          "source_statement": "Let $p_n$ be the $n$th prime with $p_1=2$. For $n\\ge2$, let $a(n)$ be the largest prime $q<p_n$ such that $p_n-q=2^i3^j$ for integers $i,j\\ge0$. If there is no such prime, put $a(n)=0$.\n\nFor every integer $2\\le n\\le10^7$ we have $a(n)>0$. The bound is on the prime index."
+        },
+        "dependencies": "Natural numbers, divisibility, powers, order and finite lists.",
+        "domains": "A prime is a natural number at least two with no positive divisors except one and itself. A permitted difference is a product of nonnegative powers of two and three.",
+        "evidence": {
+          "audit_sha256": "3d42b5fec4b565e9ca13e60538f1e82a268f9c0a003f2816bd22086b906852af",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9896d7e28c28974f28fa6fd924fb6e0b63f5e8f0c67dd495a49ad9e4cbf02945"
+        },
+        "nonvacuity": "The prime three has the witness two with gap one. The prime one hundred twenty-seven has predecessor one hundred nine with gap eighteen.",
+        "preparer": "site-publication-dca6ea5367400cd1614db5ee05f9ff549c62b24c",
+        "reviewer": "site-review-X1f1Y8kO8DPrIyfmzGbvHQ-rZOJNaQ-pB7u0PNGBdTE",
+        "source_sha256": "fdecf44b6cca1386d297839a3ba88800d3b064735b152db3fa3f9a3ca18d48c0",
+        "target_digest": "69aa11b77ccccc66538d873b6dc60d92eeea503721b5be8019c63abb821ee71d"
+      },
+      "source": {
+        "authors": [
+          "Sean A. Irvine"
+        ],
+        "locator": "OEIS A394660, revision thirty, lines five and six, the parenthetical report of verification through the ten millionth index. The offset is on line twenty-nine.",
+        "path": "README.md",
+        "prior_credit": "Lei Zhou reported the initial check. Sean A. Irvine raised the reported bound to ten million in revision twenty-four. Chai Wah Wu later supplied a heap search. Credit for the index change belongs to Irvine.",
+        "revision": "dca6ea5367400cd1614db5ee05f9ff549c62b24c",
+        "sha256": "fdecf44b6cca1386d297839a3ba88800d3b064735b152db3fa3f9a3ca18d48c0"
+      },
+      "state": "ready",
+      "target_digest": "69aa11b77ccccc66538d873b6dc60d92eeea503721b5be8019c63abb821ee71d"
     }
   }
 }
